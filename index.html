@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriSmart | Crop Planner + Cost Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌾 AgriSmart</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="tips.html" class="nav-link">Tips</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero fade-in">
+    <div class="slideshow-container">
+      <div class="slide active" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.8), rgba(6,112,88,0.8)), url('https://images.unsplash.com/photo-1565120130289-bdbf3f4a30e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.8), rgba(6,112,88,0.8)), url('https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.8), rgba(6,112,88,0.8)), url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.8), rgba(6,112,88,0.8)), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.8), rgba(6,112,88,0.8)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      
+      <div class="slideshow-nav">
+        <button class="nav-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="nav-btn next" onclick="changeSlide(1)">&#10095;</button>
+      </div>
+      
+      <div class="slideshow-dots">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <h1>AgriSmart</h1>
+      <p>Plan smarter planting, maximize yield, and reduce cost — all in one dashboard.</p>
+      <a href="#app" class="btn pulse">Start Planning</a>
+    </div>
+  </header>
+
+  <main id="app" class="container slide-up">
+    <section class="card input-card bounce-in">
+      <h2>Crop Planner + Budget Advisor</h2>
+      <p>Choose crops, area, and your location. Get planting and cost guidance instantly.</p>
+
+      <div class="grid-inputs">
+        <div class="input-group">
+          <label for="crop">Crop</label>
+          <select id="crop">
+            <option value="wheat">Wheat</option>
+            <option value="rice">Rice</option>
+            <option value="corn">Corn</option>
+            <option value="potato">Potato</option>
+            <option value="tomato">Tomato</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="area">Area (acres)</label>
+          <input type="number" id="area" min="0.1" step="0.1" value="1" />
+        </div>
+
+        <div class="input-group">
+          <label for="soil">Soil Type</label>
+          <select id="soil">
+            <option value="loam">Loamy</option>
+            <option value="sandy">Sandy</option>
+            <option value="clay">Clay</option>
+            <option value="silt">Silty</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-actions">
+        <button id="estimateBtn" class="btn glow">Calculate</button>
+        <button id="resetBtn" class="btn btn-secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="card results-card fade-in-delay">
+      <h3>Recommended Plan</h3>
+      <div id="planResult" class="result-box">Select values and click Calculate.</div>
+      <h3>Cost Estimate</h3>
+      <div id="costResult" class="result-box">—</div>
+      <h3>Key Tips</h3>
+      <ul id="tips" class="tip-list"><li>Calculated suggestions appear here.</li></ul>
+    </section>
+
+    <section class="card info-card slide-in-left">
+      <h3>Agriculture Real-World Impact</h3>
+      <p>AgriSmart helps small farmers reduce waste and increase yield by providing actionable recommendations tailored to crop, area, and soil type. It turns data into decisions without complicated external tools.</p>
+      <div class="stats">
+        <div class="stat-item"><strong class="counter" data-target="80">0</strong><span>% More efficient water use</span></div>
+        <div class="stat-item"><strong class="counter" data-target="35">0</strong><span>% Lower seed costs</span></div>
+        <div class="stat-item"><strong class="counter" data-target="40">0</strong><span>% Higher production potential</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>AgriSmart • Built with HTML, CSS, JavaScript • Free farm planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

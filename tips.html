@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tips | AgriSmart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌾 AgriSmart</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="tips.html" class="nav-link active">Tips</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero fade-in">
+    <div class="slideshow-container">
+      <div class="slide active" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1565120130289-bdbf3f4a30e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      
+      <div class="slideshow-dots">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <h1>Farming Tips & Best Practices</h1>
+      <p>Expert advice to boost your farm's productivity and sustainability.</p>
+    </div>
+  </header>
+
+  <main class="container slide-up">
+    <section class="card tips-grid">
+      <h2>Essential Farming Tips</h2>
+      <div class="tips-list">
+        <div class="tip-card bounce-in">
+          <h3>🌱 Soil Health</h3>
+          <p>Test your soil pH regularly. Most crops prefer a pH between 6.0 and 7.0. Add organic matter like compost to improve soil structure and fertility.</p>
+        </div>
+        <div class="tip-card fade-in-delay">
+          <h3>💧 Water Management</h3>
+          <p>Use drip irrigation to reduce water waste. Water early morning or evening to minimize evaporation. Monitor soil moisture levels.</p>
+        </div>
+        <div class="tip-card slide-in-left">
+          <h3>🔄 Crop Rotation</h3>
+          <p>Rotate crops annually to prevent soil depletion and reduce pest problems. Avoid planting the same crop family in the same area consecutively.</p>
+        </div>
+        <div class="tip-card bounce-in">
+          <h3>🐛 Pest Control</h3>
+          <p>Use integrated pest management. Encourage beneficial insects, use organic pesticides when needed, and monitor crops regularly for early detection.</p>
+        </div>
+        <div class="tip-card fade-in-delay">
+          <h3>🌿 Organic Fertilizers</h3>
+          <p>Apply compost, manure, or green manure to improve soil health. Use chemical fertilizers sparingly and follow recommended application rates.</p>
+        </div>
+        <div class="tip-card slide-in-left">
+          <h3>📅 Seasonal Planning</h3>
+          <p>Plan your planting schedule based on local climate. Use our crop planner to determine optimal sowing times for maximum yield.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card seasonal-tips">
+      <h2>Seasonal Tips</h2>
+      <div class="season-tabs">
+        <button class="tab-btn active" data-season="kharif">Kharif (Monsoon)</button>
+        <button class="tab-btn" data-season="rabi">Rabi (Winter)</button>
+        <button class="tab-btn" data-season="zaid">Zaid (Summer)</button>
+      </div>
+      <div id="season-content" class="season-content">
+        <div class="season-item active" data-season="kharif">
+          <h3>Kharif Season Tips</h3>
+          <ul>
+            <li>Prepare fields before monsoon rains</li>
+            <li>Plant rice, maize, and cotton</li>
+            <li>Ensure proper drainage to prevent waterlogging</li>
+            <li>Monitor for fungal diseases during humid weather</li>
+          </ul>
+        </div>
+        <div class="season-item" data-season="rabi">
+          <h3>Rabi Season Tips</h3>
+          <ul>
+            <li>Plant wheat, barley, and mustard</li>
+            <li>Conserve soil moisture during dry spells</li>
+            <li>Protect crops from frost in colder regions</li>
+            <li>Apply balanced fertilizers for winter crops</li>
+          </ul>
+        </div>
+        <div class="season-item" data-season="zaid">
+          <h3>Zaid Season Tips</h3>
+          <ul>
+            <li>Grow vegetables and fodder crops</li>
+            <li>Use residual soil moisture efficiently</li>
+            <li>Choose heat-tolerant varieties</li>
+            <li>Implement protective measures against heat stress</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>AgriSmart • Built with HTML, CSS, JavaScript • Free farm planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Seasonal tips tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const seasonItems = document.querySelectorAll('.season-item');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        seasonItems.forEach(item => item.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelector(`.season-item[data-season="${btn.dataset.season}"]`).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

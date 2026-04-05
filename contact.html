@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | AgriSmart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌾 AgriSmart</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="tips.html" class="nav-link">Tips</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero fade-in">
+    <div class="slideshow-container">
+      <div class="slide active" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1565120130289-bdbf3f4a30e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="slide" style="background-image: linear-gradient(110deg, rgba(28,169,120,0.4), rgba(6,112,88,0.4)), url('https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');"></div>
+      
+      <div class="slideshow-dots">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+      <p>Get in touch with our team for support, feedback, or partnerships.</p>
+    </div>
+  </header>
+
+  <main class="container slide-up">
+    <section class="card contact-form">
+      <h2>Send us a Message</h2>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option value="general">General Inquiry</option>
+            <option value="support">Technical Support</option>
+            <option value="feedback">Feedback</option>
+            <option value="partnership">Partnership</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn glow">Send Message</button>
+      </form>
+    </section>
+
+    <section class="card contact-info slide-in-left">
+      <h2>Get in Touch</h2>
+      <div class="contact-details">
+        <div class="contact-item">
+          <h3>📧 Email</h3>
+          <p>support@agrismart.com</p>
+        </div>
+        <div class="contact-item">
+          <h3>📞 Phone</h3>
+          <p>+91 1800-123-4567</p>
+        </div>
+        <div class="contact-item">
+          <h3>📍 Address</h3>
+          <p>AgriTech Hub, Bangalore, Karnataka, India</p>
+        </div>
+        <div class="contact-item">
+          <h3>🕒 Support Hours</h3>
+          <p>Mon-Fri: 9 AM - 6 PM IST</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>How accurate are the yield predictions?</h3>
+        <p>Our predictions are based on historical data and local conditions. Actual yields may vary due to weather, soil quality, and farming practices.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is AgriSmart free to use?</h3>
+        <p>Yes, the basic features are completely free. We may offer premium features in the future.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use this for commercial farming?</h3>
+        <p>Absolutely! AgriSmart is designed for farmers of all scales, from small plots to large commercial operations.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>AgriSmart • Built with HTML, CSS, JavaScript • Free farm planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact form handling
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for your message! We\'ll get back to you soon.');
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
